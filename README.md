@@ -36,20 +36,20 @@ The testing process covered the main website modules and user interactions to va
 
 ## 2. Test Execution Summary
 
-A total of **128 manual test cases** were documented and executed.
+A total of **128 manual test cases** were documented and executed. One bug was found in the first run. After it was fixed, all test cases were executed again.
 
-| Metric | Result |
-|---|---:|
-| Total Test Cases | 128 |
-| Executed | 128 |
-| Passed | 127 |
-| Failed | 1 |
-| Not Executed | 0 |
-| Execution Rate | 100% |
-| Pass Rate | 99.22% |
-| Fail Rate | 0.78% |
+| Metric | First Run | After Retest |
+|---|---:|---:|
+| Total Test Cases | 128 | 128 |
+| Executed | 128 | 128 |
+| Passed | 127 | **128** |
+| Failed | 1 | **0** |
+| Not Executed | 0 | 0 |
+| Execution Rate | 100% | 100% |
+| Pass Rate | 99.22% | **100%** |
+| Fail Rate | 0.78% | **0%** |
 
-**Overall Result:** 127 out of 128 test cases passed, while 1 case recorded a failure requiring further attention.
+**Overall Result:** The first run found 1 bug (127 of 128 passed). The bug was fixed, and after the retest **all 128 test cases passed, giving a 100% pass rate**.
 
 ---
 
@@ -57,21 +57,21 @@ A total of **128 manual test cases** were documented and executed.
 
 The testing process recorded **1 failed test case**, documented separately in the Bug Report with its screenshots in the Bug Evidence folder.
 
-| Area | Failed Cases | Reported Finding |
-|---|---:|---|
-| Shop Filters & Sorting | 1 | The "Clear filters" button does not remove the chosen sorting, and there is no clear option when only a sort is chosen |
+| Bug ID | Area | Reported Finding | Status |
+|---|---|---|---|
+| BUG_001 | Shop Filters & Sorting | The "Clear filters" button does not remove the chosen sorting, and there is no clear option when only a sort is chosen | ✅ Fixed |
 
 ---
 
 ## 4. Retesting
 
-After the reported bug was fixed, the test cases were executed again and documented in the Retest folder, with screenshots in the Retest Evidence folder.
+After the development team fixed BUG_001, all 128 test cases were executed again to confirm the fix and make sure nothing else broke. The results are in the Retest folder, the screenshots are in the Retest Evidence folder, and the summary is in the Retest Report (PDF).
 
 | Bug ID | Test Case | First Run | Retest |
 |---|---|---|---|
 | BUG_001 | TC_031 | Fail | Pass |
 
-**Retest Result:** 128 out of 128 test cases passed. The "Clear filters" button now removes all filters, including the chosen sorting.
+**Retest Result:** The bug is fixed. The "Clear filters" button now removes all filters, including the chosen sorting. **128 out of 128 test cases passed (100%)**, with no open bugs.
 
 ---
 
@@ -87,6 +87,7 @@ The repository contains the following testing documents:
 | Final-Report | Final QA Report (PDF) | Project overview, testing metrics, key findings, and final conclusion |
 | Retest | Retest Test Cases (Excel) | Test cases executed again after the reported bug was fixed |
 | Retest-Evidence | Screenshots | Screenshots of the retested case after the fix |
+| Retest-Report | Retest Report (PDF) | Retest summary: the fixed bug, first run vs retest results, and the 100% final pass rate |
 
 These documents provide a complete record of the manual testing activities performed during the project.
 
@@ -105,15 +106,15 @@ These documents provide a complete record of the manual testing activities perfo
 
 **Tools Used**
 - Microsoft Excel – Test case management and bug documentation
-- PDF – Final testing report
+- PDF – Final testing report and retest report
 
 ---
 
 ## 7. Conclusion
 
-Manual testing was completed with **128 executed test cases**, achieving a **99.22% pass rate** and a **100% execution rate**.
+Manual testing was completed with **128 executed test cases** and a **100% execution rate**.
 
-The only recorded finding was in the "Clear filters" button on the Shop page. After the fix, the retest passed and all **128 test cases passed (100%)**. All recorded findings and execution results are documented in the attached testing deliverables.
+The first run found **1 bug** in the "Clear filters" button on the Shop page (99.22% pass rate). The bug was reported, **fixed by the development team, and confirmed in the retest**. The final result is **128 of 128 test cases passed: a 100% pass rate with no open bugs**. All findings and results are documented in the attached testing deliverables.
 
 ---
 

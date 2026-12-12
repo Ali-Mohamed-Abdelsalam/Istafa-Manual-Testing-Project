@@ -63,7 +63,19 @@ The testing process recorded **1 failed test case**, documented separately in th
 
 ---
 
-## 4. Project Deliverables
+## 4. Retesting
+
+After the reported bug was fixed, the test cases were executed again and documented in the Retest folder, with screenshots in the Retest Evidence folder.
+
+| Bug ID | Test Case | First Run | Retest |
+|---|---|---|---|
+| BUG_001 | TC_031 | Fail | Pass |
+
+**Retest Result:** 128 out of 128 test cases passed. The "Clear filters" button now removes all filters, including the chosen sorting.
+
+---
+
+## 5. Project Deliverables
 
 The repository contains the following testing documents:
 
@@ -73,13 +85,14 @@ The repository contains the following testing documents:
 | Bug-Reports | Bug Report (Excel) | Reported failures, reproduction details, and testing observations |
 | Bug-Evidence | Screenshots | Screenshots of the reported bug |
 | Final-Report | Final QA Report (PDF) | Project overview, testing metrics, key findings, and final conclusion |
-| Retest | Retest Test Cases | Test cases executed again after the reported bug is fixed |
+| Retest | Retest Test Cases (Excel) | Test cases executed again after the reported bug was fixed |
+| Retest-Evidence | Screenshots | Screenshots of the retested case after the fix |
 
 These documents provide a complete record of the manual testing activities performed during the project.
 
 ---
 
-## 5. Testing Techniques & Tools
+## 6. Testing Techniques & Tools
 
 **Testing Techniques**
 - Functional Testing
@@ -96,11 +109,11 @@ These documents provide a complete record of the manual testing activities perfo
 
 ---
 
-## 6. Conclusion
+## 7. Conclusion
 
 Manual testing was completed with **128 executed test cases**, achieving a **99.22% pass rate** and a **100% execution rate**.
 
-The only recorded finding is in the "Clear filters" button on the Shop page. All recorded findings and execution results are documented in the attached testing deliverables.
+The only recorded finding was in the "Clear filters" button on the Shop page. After the fix, the retest passed and all **128 test cases passed (100%)**. All recorded findings and execution results are documented in the attached testing deliverables.
 
 ---
 
